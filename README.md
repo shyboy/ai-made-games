@@ -1,6 +1,6 @@
 # AI 游戏收录
 
-收录 AI 参与制作的网页版和单机版游戏，按玩法分组，方便找想玩的类型。当前共有 **56 个游戏条目**：13 个 HTML 游戏保存在本仓库，可以在线玩或下载；43 个外部条目提供原作者的试玩或获取地址。
+收录 AI 参与制作的网页版和单机版游戏，按玩法分组，方便找想玩的类型。当前共有 **60 个游戏条目**：13 个 HTML 游戏保存在本仓库，可以在线玩或下载；47 个外部条目提供原作者的试玩或获取地址。
 
 **2026-11-11 更新**：新增 12 款，新增条目均于当日核验可访问。本轮核心是 Claude Opus 5.5 的四款作品（Simon Willison，2026-10-28 称十月为氛围编程做游戏的拐点：一句“Make it a LOT more fun”真的能让游戏变好玩），以及 10 月中旬后走红的 PokéBonk（上线不久玩家破百万）、V2EX 10 月底至 11 月初的中文新作（LLM 塔防、大航海群像志、AI 代打 SLG、GLM-5.3 刹车小游戏）和两款联机新作。
 
@@ -70,6 +70,7 @@
 | Quarter Sun Cove · 南瓜农场（Claude Opus 5.5 做的南瓜农场经营模拟，英文界面） | Simon Willison | [开始游戏](https://simonw.github.io/pumpkin-farmer/) | [原仓库](https://github.com/simonw/pumpkin-farmer) |
 | AI 替我打的策略 SLG（把操作复制给 Claude / ChatGPT 代打建城练兵，MIT 开源，需登录） | xltc20 | [开始游戏](https://slg.yuntianyou.cc) | [作者发布帖](https://www.v2ex.com/t/1255182) |
 | LLM 塔防（招 Claude、GPT、DeepSeek、Qwen 当炮塔守可用性；Web 版加载较慢，以下载客户端为主） | ninvfeng | [官网及下载](https://llmtd.ninvfeng.com) | [作者发布帖](https://www.v2ex.com/t/1252432) |
+| Warship Workshop（Claude Code + Three.js WebGL2 做的 3D 战舰拼装与海战策略，含 289 零件与 30 种船体，支持 Web 与 Android，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/warship-workshop/) | [预告片](https://youtu.be/tVZazpR6cUA) |
 
 ### 动作、射击与竞速
 
@@ -90,6 +91,8 @@
 | Turbo Tails（Claude Fable 5.2 做的 3D 卡丁竞速，6 车手、漂移与道具，3 条赛道大奖赛，英文界面） | Peter Yang | [开始游戏](https://turbo-tails.vercel.app/) | [相关报道](https://www.ai-primer.com/creative/stories/fable-kart-racer) |
 | Agent of Somebody（Claude Fable 5.2 做的第三人称地牢闯关，伦敦/巴黎/纽约三关打 Boss，英文界面） | Vlad Cealicu | [开始游戏](https://www.anchorterminal.com/games/agent-of-somebody/) | [作者文章](https://www.anchorterminal.com/blog/how-we-built-agent-of-somebody) |
 | 借风计划 · 桌面飞机大战（把真小车或纸飞机放上屏幕当战机，支持手机扫码座舱、陀螺仪体感与吹气清屏，MIT 开源） | [杨老师玩AI](https://github.com/shyboy) | [开始游戏](https://shyboy.github.io/tabletop-sky-striker/) | [原仓库](https://github.com/shyboy/tabletop-sky-striker) |
+| Scarecrow Smasher（Claude Code 做的 3D 铁球竞技场动作与割草生存游戏，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/scarecrow-smasher/) | [预告片](https://youtu.be/PKz33HRhq2Q) |
+| Star Against the Dark（Claude Code 做的太空动作游戏，支持 Web 试玩与 Google Play，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/star-against-the-dark/) | [Google Play](https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark) / [预告片](https://youtu.be/MaLIMEL_olI) |
 
 ### 角色扮演与文字冒险
 
@@ -109,6 +112,7 @@
 | Clauding · 动词猎人（抓 Claude Code 转圈动词，零依赖，MIT；界面英文，帮助含中文） | [BIGBALLON](https://github.com/BIGBALLON) | [开始游戏](https://bigballon.github.io/clauding_hacker/) | [原仓库](https://github.com/BIGBALLON/clauding_hacker) |
 | Tree Appreciator · 赏树（Claude Opus 5.5 一次成型，3D 找茬：两棵同源树找三处不同，英文界面） | Simon Willison | [开始游戏](https://tools.simonwillison.net/tree-appreciator) | [作者文章](https://simonw.substack.com/p/the-october-inflection-point-for) |
 | Portals（Claude Fable 5.2 做的 450+ 程序化 3D 世界漫游，无目标无胜负的体验型作品，英文界面） | Ethan Mollick | [开始游戏](https://portals-endless-worlds.netlify.app/) | [相关报道](https://explainx.ai/blog/top-20-things-built-with-claude-fable-5-2-matt-shumer-anthropic-mollick-2026) |
+| Bridge Stress Test（Claude Code 做的 3D 铁路桥梁结构物理与列车承重益智游戏，含 55 关、关卡编辑器与每日关卡，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/bridge-stress-test/) | [预告片](https://youtu.be/zS5S8DIAf80) |
 
 ### 联机与游戏合集
 
@@ -127,7 +131,7 @@
 
 - **需要本地运行**：《天际5》按原仓库说明启动，尚无已核实的在线试玩地址；《街机口袋》需 Node.js 20 或更新版本，运行 `node server.mjs`。《LLM 塔防》Web 版加载较慢，作者建议以下载客户端为主。
 - **加载与访问**：《修仙掌门生涯》首次加载可能较慢；两则 Spy Hunter 试玩偶发人机验证。《AI 替我打的策略 SLG》需 Google 或 GitHub 登录。
-- **语言与时长**：《100 Games》《LittleJS Arcade》《EPOCH》和 Spy Hunter 为英文界面；《Clauding》界面英文、帮助含中文，《Clawd Arcade》为中英双语，《hollowlullaby》为中文作品集。《归零协议》单局约二三十分钟。新增的 Battle Drones、Emberwick、Tree Appreciator、Quarter Sun Cove、Eyrie、Fly 均为英文界面；2026-11-16 新增的 4 款亦为英文界面；《PumpkinLab》为英 / 荷双语；《PokéBonk》含简体中文。
+- **语言与时长**：《100 Games》《LittleJS Arcade》《EPOCH》和 Spy Hunter 为英文界面；《Clauding》界面英文、帮助含中文，《Clawd Arcade》为中英双语，《hollowlullaby》为中文作品集。《归零协议》单局约二三十分钟。新增的 Battle Drones、Emberwick、Tree Appreciator、Quarter Sun Cove、Eyrie、Fly 均为英文界面；2026-11-16 新增的 4 款及 Ant Games 的 4 款作品（Warship Workshop、Bridge Stress Test、Scarecrow Smasher、Star Against the Dark）亦为英文界面；《PumpkinLab》为英 / 荷双语；《PokéBonk》含简体中文。
 - **版本与同人**：《晴湾防线无尽版》《棱镜交火》《象棋》与《晴湾防线》同属 iiduce 的游戏站，无尽版难度更高。《穿越火线》《QQ 飞车》《黑神话：悟空》《天际5》《Spy Hunter》《PokéBonk》相关条目为非官方同人或致敬作品，与原游戏厂商无关。
 
 以上外部链接中，新增 12 条于 2026-11-11 检查可访问；Saltline 与《借风计划 · 桌面飞机大战》于 2026-11-15 新增并当日核验可访问；其余旧条目上次检查为 2026-09-28，本次未逐条复核。游戏内容及后续可用性以原作者网站为准。
