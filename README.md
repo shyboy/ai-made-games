@@ -1,6 +1,8 @@
 # AI 游戏收录
 
-收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **68 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 55 个外部条目提供原作者的试玩或获取地址。
+收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **73 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 60 个外部条目提供原作者的试玩或获取地址。
+
+**2026-12-27 更新**：新增 5 款外链投稿：EV LOONG 的圣诞雪山挑战、秋名山漂移王、纽约公路赛，以及《巨钳湾 · Echo Squad》和《同桌默契大考验 One or Two?》。当日两款休闲游戏通过开局核验；三款赛车入口有响应，驾驶操作尚待复核。
 
 **2026-12-24 更新**：合并收录 Ant Games 使用 Claude Code 开发的 4 款免费 3D/动作网页游戏（Warship Workshop、Bridge Stress Test、Scarecrow Smasher、Star Against the Dark），当日核验均可访问。
 
@@ -10,7 +12,9 @@
 
 **2026-11-15 更新**：新增 Saltline（Claude Fable 5.2 一次生成的 3D 第一人称射击）与《借风计划 · 桌面飞机大战》（实体玩具压屏视错觉 + 手机扫码座舱双模飞机大战），当日核验可访问。
 
-**[打开可视化游戏目录](https://shyboy.github.io/ai-made-games/)**
+**[打开 AI ARCADE 游戏库](https://shyboy.github.io/ai-made-games/)**
+
+可以按玩法和来源筛选，或搜索游戏名、作者和 AI 工具。点击封面进入游戏或获取页面，点击标题查看详情、出处和可用的下载链接。收藏与游玩记录仅保存在当前浏览器。封面与精选横幅由 AI 创作，仅供示意。
 
 ## 仓库内的游戏
 
@@ -112,6 +116,9 @@
 | 借风计划 · 桌面飞机大战（把真小车或纸飞机放上屏幕当战机，支持手机扫码座舱、陀螺仪体感与吹气清屏，MIT 开源） | [杨老师玩AI](https://github.com/shyboy) | [开始游戏](https://shyboy.github.io/tabletop-sky-striker/) | [原仓库](https://github.com/shyboy/tabletop-sky-striker) |
 | Scarecrow Smasher（Claude Code 做的 3D 铁球竞技场动作与割草生存游戏，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/scarecrow-smasher/) | [预告片](https://youtu.be/PKz33HRhq2Q) |
 | Star Against the Dark（Claude Code 做的太空动作游戏，支持 Web 试玩与 Google Play，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/star-against-the-dark/) | [Google Play](https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark) / [预告片](https://youtu.be/MaLIMEL_olI) |
+| EV LOONG：圣诞雪山挑战（Alpine Rush Christmas Edition）（作者主导、AI 辅助迭代开发，基于东川越野赛代码；驾驶 SUV 下雪坡，穿越旗门和跳跃环、收集金币，共 10 关） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-christmas-downhill.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8080489255) |
+| EV LOONG：秋名山漂移王（Akina Drift King）（作者主导、AI 辅助开发；两款车辆、10 项夜间漂移挑战，兼顾漂移得分、豆腐完好度与徽章） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-akina-drift-king.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8080489255) |
+| EV LOONG：纽约公路赛（New York Street Race）（作者主导、AI 辅助开发；10 款车辆，曼哈顿风格的 10 公里赛道，包含天气变化及窄车捷径） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-new-york-street-race.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8080489255) |
 
 ### 角色扮演与文字冒险
 
@@ -132,6 +139,8 @@
 | Tree Appreciator · 赏树（Claude Opus 5.5 一次成型，3D 找茬：两棵同源树找三处不同，英文界面） | Simon Willison | [开始游戏](https://tools.simonwillison.net/tree-appreciator) | [作者文章](https://simonw.substack.com/p/the-october-inflection-point-for) |
 | Portals（Claude Fable 5.2 做的 450+ 程序化 3D 世界漫游，无目标无胜负的体验型作品，英文界面） | Ethan Mollick | [开始游戏](https://portals-endless-worlds.netlify.app/) | [相关报道](https://explainx.ai/blog/top-20-things-built-with-claude-fable-5-2-matt-shumer-anthropic-mollick-2026) |
 | Bridge Stress Test（Claude Code 做的 3D 铁路桥梁结构物理与列车承重益智游戏，含 55 关、关卡编辑器与每日关卡，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/bridge-stress-test/) | [预告片](https://youtu.be/zS5S8DIAf80) |
+| 巨钳湾 · Echo Squad（Codex 参与设计、关卡、程序与测试等；前几发骑士会沿原轨迹重演，利用同步命中解谜，12 关、每关最多 5 发） | Echo Squad Studio | [开始游戏](https://echo-squad-bay.workspace-689088.chatgpt.site/) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/12) |
+| 同桌默契大考验 One or Two?（Codex 开发、Claude 辅助审阅；同桌共用一部手机，猜主角二选一的答案，倒数后同时比手势，免费免注册，另有可选付费题卡定制） | EFANCY Studio | [开始游戏](https://betterthanhtml.com/workshop/a6o19428) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/13) |
 
 ### 联机与游戏合集
 
