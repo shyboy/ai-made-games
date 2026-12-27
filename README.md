@@ -1,6 +1,8 @@
 # AI 游戏收录
 
-收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **73 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 60 个外部条目提供原作者的试玩或获取地址。
+收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **82 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 69 个外部条目提供原作者的试玩或获取地址。
+
+**2026-12-28 更新**　新增 9 款外链投稿，包含[《万物工坊》](https://shyboy.github.io/ai-made-games/#game-81)《轮渡存根》《错红线》《精灵奇想物语》、Kamea、Dots Town，以及 EV LOONG 的电龙赛车、东川越野赛和沙漠电音赛车。已在电脑浏览器核对入口和开局界面，未逐款通关或用手机实测。
 
 **2026-12-27 更新**：新增 5 款外链投稿：EV LOONG 的圣诞雪山挑战、秋名山漂移王、纽约公路赛，以及《巨钳湾 · Echo Squad》和《同桌默契大考验 One or Two?》。当日两款休闲游戏通过开局核验；三款赛车入口有响应，驾驶操作尚待复核。
 
@@ -94,6 +96,8 @@
 | AI 替我打的策略 SLG（把操作复制给 Claude / ChatGPT 代打建城练兵，MIT 开源，需登录） | xltc20 | [开始游戏](https://slg.yuntianyou.cc) | [作者发布帖](https://www.v2ex.com/t/1255182) |
 | LLM 塔防（招 Claude、GPT、DeepSeek、Qwen 当炮塔守可用性；Web 版加载较慢，以下载客户端为主） | ninvfeng | [官网及下载](https://llmtd.ninvfeng.com) | [作者发布帖](https://www.v2ex.com/t/1252432) |
 | Warship Workshop（Claude Code + Three.js WebGL2 做的 3D 战舰拼装与海战策略，含 289 零件与 30 种船体，支持 Web 与 Android，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/warship-workshop/) | [预告片](https://youtu.be/tVZazpR6cUA) |
+| Kamea（英文策略棋，可挑战电脑、同屏双人或在线对弈） | Brad Moore | [开始游戏](https://retroarcade.ai/kamea/) | [投稿说明](https://github.com/shyboy/ai-made-games/issues/14) |
+| 万物工坊 · Matter Workshop（像素沙盒，86 种物质，支持生存和自由实验，需手动存档） | Shengteng Hou | [开始游戏](https://shengtenghou4-star.github.io/matter-workshop/) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/16) |
 
 ### 动作、射击与竞速
 
@@ -119,6 +123,9 @@
 | EV LOONG：圣诞雪山挑战（Alpine Rush Christmas Edition）（作者主导、AI 辅助迭代开发，基于东川越野赛代码；驾驶 SUV 下雪坡，穿越旗门和跳跃环、收集金币，共 10 关） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-christmas-downhill.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8080489255) |
 | EV LOONG：秋名山漂移王（Akina Drift King）（作者主导、AI 辅助开发；两款车辆、10 项夜间漂移挑战，兼顾漂移得分、豆腐完好度与徽章） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-akina-drift-king.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8080489255) |
 | EV LOONG：纽约公路赛（New York Street Race）（作者主导、AI 辅助开发；10 款车辆，曼哈顿风格的 10 公里赛道，包含天气变化及窄车捷径） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-new-york-street-race.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8080489255) |
+| 电龙赛车 · EV LOONG Electric Racing（七条赛道，含转播与拍照模式，推荐电脑键盘） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10) |
+| 电龙：东川越野赛 · EV LOONG Dongchuan Off-Road（6.89 公里山地赛段，选线过河，推荐电脑键盘） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-7997339122) |
+| EV LOONG：沙漠电音赛车（Desert Rave）（三段音乐节赛程，从白天跑到夜晚，支持键盘和触控） | [李臻 / SoloPup（OakcoderX）](https://github.com/OakcoderX) | [开始游戏](https://evloong-desert-rave.crdc95k4nj.chatgpt.site/?track=canyon&lang=en&sky=canyon-sun) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/10#issuecomment-8120535340) |
 
 ### 角色扮演与文字冒险
 
@@ -129,6 +136,8 @@
 | 天际5（需本地运行） | [zexadev](https://github.com/zexadev) | [下载及运行说明](https://github.com/zexadev/tianjie5#快速开始) | [原仓库](https://github.com/zexadev/tianjie5) |
 | 归零协议（只带三件现代物品，从崇祯元年或道光年间走出不同结局） | [ddter](https://www.v2ex.com/member/ddter) | [开始游戏](https://zero.flyabc.fun/) | [作者发布帖](https://www.v2ex.com/t/1224184) |
 | Emberwick（Claude Opus 5.5 做的奇幻村庄 RPG，约 15 分钟剧情，含关卡编辑器，英文界面） | Simon Willison | [开始游戏](https://simonw.github.io/emberwick/v11/emberwick.html) | [作者文章](https://simonw.substack.com/p/the-october-inflection-point-for) |
+| 错红线（古风文字冒险，前十回免登录免费，AI 续写有可选付费额度） | 白日梦想家 Story | [免费试玩](https://hidaydream.com/demo?book=cuohongxian&from=aimadegames) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/8) |
+| 精灵奇想物语（放置养成，进化前后的精灵可同队，目前为内测版） | 卷死得了工作室 | [直接试玩](https://koudaiclick.com/) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/9) |
 
 ### 益智与休闲
 
@@ -141,6 +150,7 @@
 | Bridge Stress Test（Claude Code 做的 3D 铁路桥梁结构物理与列车承重益智游戏，含 55 关、关卡编辑器与每日关卡，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/bridge-stress-test/) | [预告片](https://youtu.be/zS5S8DIAf80) |
 | 巨钳湾 · Echo Squad（Codex 参与设计、关卡、程序与测试等；前几发骑士会沿原轨迹重演，利用同步命中解谜，12 关、每关最多 5 发） | Echo Squad Studio | [开始游戏](https://echo-squad-bay.workspace-689088.chatgpt.site/) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/12) |
 | 同桌默契大考验 One or Two?（Codex 开发、Claude 辅助审阅；同桌共用一部手机，猜主角二选一的答案，倒数后同时比手势，免费免注册，另有可选付费题卡定制） | EFANCY Studio | [开始游戏](https://betterthanhtml.com/workshop/a6o19428) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/13) |
+| 轮渡存根（单人或双人推理，免费解谜，正篇另购） | 陈陈 | [开始游戏](https://last-shift-ferry.cuddlydecor1025.chatgpt.site/) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/5) |
 
 ### 联机与游戏合集
 
@@ -154,6 +164,7 @@
 | hollowlullaby 小游戏合集（中文 vibe-coding 的 WASM 作品集） | [maweis](https://github.com/maweis1981) | [开始游戏](https://maweis.com/rust_bevy_lua_game/) | [原仓库](https://github.com/maweis1981/rust_bevy_lua_game) |
 | Eyrie（Claude Code 做的联机合作 Roguelike，抓精灵守神社抗波次，英文界面） | — | [开始游戏](https://playeyrie.com) | [收录来源](https://vibecodedapps.dev/games/) |
 | Fly（100% AI 制作的多人在线飞行模拟，可空战，英文界面） | — | [开始游戏](https://fly.pieter.com) | [收录来源](https://vibecodedapps.dev/games/) |
+| Dots Town（多人 RPG，直接观看十人副本回放，派自己的 AI 参战需承担模型费用） | coolzeta | [观看回放](https://dotstown.org/raid?lang=zh) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/6) |
 
 ### 游玩前说明
 

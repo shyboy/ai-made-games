@@ -160,6 +160,8 @@
   }
   function route(){
     const hash=location.hash.slice(1);
+    const linkedCard=hash.startsWith('game-') && lookup.get(hash.slice(5));
+    if(dialog.open && !linkedCard)dialog.close();
     resetFilters();
     view=Object.hasOwn(viewTitles,hash)?hash:'home';
     if(hash==='ad-games'||hash==='ad-title')genre='ads';
@@ -168,6 +170,7 @@
     mobileSearch(false);
     render();
     if(genre!=='all'||scope!=='any')one('.library').scrollIntoView();else window.scrollTo(0,0);
+    if(linkedCard)detail(linkedCard);
   }
   function setHash(hash){
     if(location.hash.slice(1)===hash||(!location.hash&&hash==='home'))route();
@@ -226,6 +229,9 @@
   });
   function detail(card){
     const {id,title:full,info,author,origin,action}=card.dataset;
+    if(location.hash.startsWith('#game-') && location.hash!=='#game-'+id){
+      try{history.replaceState(null,'','#game-'+id)}catch{}
+    }
     dialog.dataset.id=id;
     one('img',dialog).src=one('img',card).src;
     one('#detail-info').textContent=info+'  ·  '+(origin==='local'?'仓库内游戏':'外部游戏');
@@ -233,7 +239,7 @@
     one('#credit').textContent=author?(id==='21'||id==='22'||id==='23'||id==='29'?'发布者：':'作者：')+author:'';
     one('#description').textContent=one('.extra p',card).textContent;
     one('#session-note').hidden=!volatile;
-    one('#verify').hidden=!['68','69','70'].includes(id);
+    one('#verify').hidden=!['68','69','70','77','78','79'].includes(id);
     const main=one('.primary',dialog);
     main.href=one('.launch',card).getAttribute('href');
     one('span',main).textContent=action;
@@ -252,6 +258,9 @@
   }
   one('.primary',dialog).onclick=()=>remember(dialog.dataset.id);
   one('#detail-save').onclick=()=>toggle(dialog.dataset.id);
+  dialog.addEventListener('close',()=>{
+    if(location.hash.startsWith('#game-') && !dialog.open)filterChange();
+  });
   one('.close',dialog).onclick=()=>dialog.close();
   dialog.addEventListener('click',e=>{
     const box=dialog.getBoundingClientRect();
