@@ -1,8 +1,8 @@
 # AI 游戏收录
 
-收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **82 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 69 个外部条目提供原作者的试玩或获取地址。
+收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **83 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 70 个外部条目提供原作者的试玩或获取地址。
 
-**2026-12-28 更新**　新增 9 款外链投稿，包含[《万物工坊》](https://shyboy.github.io/ai-made-games/#game-81)《轮渡存根》《错红线》《精灵奇想物语》、Kamea、Dots Town，以及 EV LOONG 的电龙赛车、东川越野赛和沙漠电音赛车。已在电脑浏览器核对入口和开局界面，未逐款通关或用手机实测。
+**2026-12-28 更新**　新增 10 款外链投稿，包含[《桌上山居》](https://shyboy.github.io/ai-made-games/#game-82)（18+ 电脑试玩）、[《万物工坊》](https://shyboy.github.io/ai-made-games/#game-81)《轮渡存根》《错红线》《精灵奇想物语》、Kamea、Dots Town，以及 EV LOONG 的电龙赛车、东川越野赛和沙漠电音赛车。已在电脑浏览器核对入口。《桌上山居》仅核对到年龄确认页。未逐款通关或用手机实测。
 
 **2026-12-27 更新**：新增 5 款外链投稿：EV LOONG 的圣诞雪山挑战、秋名山漂移王、纽约公路赛，以及《巨钳湾 · Echo Squad》和《同桌默契大考验 One or Two?》。当日两款休闲游戏通过开局核验；三款赛车入口有响应，驾驶操作尚待复核。
 
@@ -98,6 +98,7 @@
 | Warship Workshop（Claude Code + Three.js WebGL2 做的 3D 战舰拼装与海战策略，含 289 零件与 30 种船体，支持 Web 与 Android，英文界面） | [Ant Games](https://antgames.ai/) | [开始游戏](https://antgames.ai/play/warship-workshop/) | [预告片](https://youtu.be/tVZazpR6cUA) |
 | Kamea（英文策略棋，可挑战电脑、同屏双人或在线对弈） | Brad Moore | [开始游戏](https://retroarcade.ai/kamea/) | [投稿说明](https://github.com/shyboy/ai-made-games/issues/14) |
 | 万物工坊 · Matter Workshop（像素沙盒，86 种物质，支持生存和自由实验，需手动存档） | Shengteng Hou | [开始游戏](https://shengtenghou4-star.github.io/matter-workshop/) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/16) |
+| 桌上山居 · Desk Valley（18+ 桌面小窗种田，电脑 Chrome / Edge，中英双语，免费自愿试玩，可随时退出或反馈） | Desk Valley | [查看试玩说明](https://desk-valley-playtest.wzt247873294.chatgpt.site/join?lang=zh&via=ai-made-games) | [作者投稿](https://github.com/shyboy/ai-made-games/issues/7) |
 
 ### 动作、射击与竞速
 
