@@ -1,0 +1,20 @@
+name = "ai-made-games-reviews"
+main = "worker.mjs"
+compatibility_date = "2026-10-01"
+workers_dev = true
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-made-games-reviews"
+database_id = "b2146720-12ae-493e-9bc5-f1e05acecd06"
+
+[[ratelimits]]
+name = "WRITES"
+namespace_id = "6738102"
+simple = { limit = 12, period = 60 }
+
+[[ratelimits]]
+name = "READS"
+namespace_id = "6738103"
+simple = { limit = 120, period = 60 }

@@ -19,6 +19,15 @@
     ['67','Ant Games','驾驶星际战机，迎战深空中的黑暗。']
   ];
   const title = card => one('h3',card).textContent;
+  const picks = {
+    solo:['自己放松','一个人也能玩。想随时停下来，试试翻牌或消除。',['14','17','19','48','0','15']],
+    friends:['朋友同玩','两人可以拆船票、下棋，三人以上可以用一部手机玩默契问答。',['73','80','72','36','31','40']],
+    lab:['动手实验','试着改变一个条件，看看水流、桥梁承重和飞行操控会怎样变化。',['81','65','63','64']]
+  };
+  const reviews=window.arcadeReviews?.({cards,dialog,title,render,open:card=>detail(card,true)}) || {
+    load(){ one('.score-strip').hidden=true;one('.detail-tabs').hidden=true; },
+    compare(){return 0;},display(){},rankingNote(){return '评分暂不可用。';}
+  };
   const norm = s => s.normalize('NFKC').toLowerCase().replace(/[\s·:：，、。._?-]+/g,'');
   const terms = new Map(cards.map(card => [card, norm([
     card.dataset.title,card.dataset.author,card.dataset.info,one('.cardline',card).textContent,
@@ -116,9 +125,18 @@
   };
   function render(){
     const words=search.value.trim().split(/\s+/).map(norm).filter(Boolean);
+    const pick=Object.hasOwn(picks,location.hash.slice(1)) && view==='home' ? picks[location.hash.slice(1)] : null;
     const filters=words.length>0||scope!=='any'||genre!=='all';
-    hero.hidden=view!=='home'||words.length>0;
-    one('#listtitle').textContent=words.length?'搜索结果':viewTitles[view];
+    hero.hidden=view!=='home'||words.length>0||!!pick;
+    all('.pick-row a').forEach(a=>{
+      if(a.hash===location.hash)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    });
+    const rating=sort.value==='rating';
+    const selection=one('#selection');
+    selection.hidden=!rating && !pick;
+    one('span',selection).textContent=(pick?pick[1]+' ':'')+(rating?reviews.rankingNote():'');
+    one('#selection a').textContent=pick?'退出选集':'恢复默认';
+    one('#listtitle').textContent=words.length?'搜索结果':pick?pick[0]:viewTitles[view];
     all('nav a').forEach(el=>{
       if (view===el.dataset.view) el.setAttribute('aria-current','page');
       else el.removeAttribute('aria-current');
@@ -126,7 +144,7 @@
     all('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.genre===genre)));
     one('#scope span').textContent=scopeLabels[scope];
     all('#scope-menu button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.scope===scope)));
-    const order=view==='recent'?recent:view==='favorites'?[...saved].reverse():null;
+    const order=pick?pick[2]:view==='recent'?recent:view==='favorites'?[...saved].reverse():null;
     const matches = card => (!order || order.includes(card.dataset.id)) &&
        (scope==='any'||card.dataset.origin===scope) &&
        (genre==='all'||card.dataset.genre.split(' ').includes(genre)) &&
@@ -136,7 +154,8 @@
     one('#sorttext').textContent=sort.selectedOptions[0].textContent;
     // The previous static gallery listed recent batches at the end, after the original groups.
     const priority=c=>{const n=Number(c.dataset.id);return n<8?63.1+n/100:n;};
-    if(sort.value==='latest') shown.sort((a,b)=>priority(b)-priority(a));
+    if(sort.value==='rating'||sort.value==='popular') shown.sort((a,b)=>reviews.compare(a,b,sort.value));
+    else if(sort.value==='latest') shown.sort((a,b)=>priority(b)-priority(a));
     else if(sort.value==='name') shown.sort((a,b)=>title(a).localeCompare(title(b),'zh-CN'));
     else if(order) shown.sort((a,b)=>order.indexOf(a.dataset.id)-order.indexOf(b.dataset.id));
     const visible=new Set(shown);
@@ -160,28 +179,29 @@
   }
   function route(){
     const hash=location.hash.slice(1);
-    const linkedCard=hash.startsWith('game-') && lookup.get(hash.slice(5));
+    const linkedCard=/^(game|review)-[0-9]+$/.test(hash) && lookup.get(hash.split('-')[1]);
     if(dialog.open && !linkedCard)dialog.close();
     resetFilters();
     view=Object.hasOwn(viewTitles,hash)?hash:'home';
+    if(hash==='ratings')sort.value='rating';
     if(hash==='ad-games'||hash==='ad-title')genre='ads';
     if(hash==='local-title')scope='local';
     if(hash==='external-title')scope='external';
     mobileSearch(false);
     render();
-    if(genre!=='all'||scope!=='any')one('.library').scrollIntoView();else window.scrollTo(0,0);
-    if(linkedCard)detail(linkedCard);
+    if(genre!=='all'||scope!=='any'||hash==='ratings'||Object.hasOwn(picks,hash))one('.discovery').scrollIntoView();else window.scrollTo(0,0);
+    if(linkedCard)detail(linkedCard,hash.startsWith('review-'));
   }
   function setHash(hash){
     if(location.hash.slice(1)===hash||(!location.hash&&hash==='home'))route();
     else location.hash=hash;
   }
   function filterChange(){
-    const hash=view!=='home'?view:genre==='ads'?'ad-games':scope==='local'?'local-title':scope==='external'?'external-title':'home';
+    const hash=Object.hasOwn(picks,location.hash.slice(1))?location.hash.slice(1):view!=='home'?view:genre==='ads'?'ad-games':scope==='local'?'local-title':scope==='external'?'external-title':'home';
     if(location.hash!=='#'+hash)try{history.replaceState(null,'','#'+hash)}catch{}
     render();
   }
-  all('nav a,.brand').forEach(a=>a.addEventListener('click',e=>{
+  all('nav a,.brand,.discovery a,#selection a').forEach(a=>a.addEventListener('click',e=>{
     if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
     e.preventDefault();setHash(a.hash.slice(1));
   }));
@@ -205,7 +225,10 @@
     setMenu(false);filterChange();one('#scope').focus({preventScroll:true});
   });
   document.addEventListener('click',e=>{if(!e.target.closest('.source'))setMenu(false);});
-  sort.onchange=render;
+  sort.onchange=()=>{
+    if(location.hash==='#ratings' && sort.value!=='rating')history.replaceState(null,'','#home');
+    render();
+  };
   function mobileSearch(open) {
     document.body.classList.toggle('searching',open);
     one('#mobile-search use').setAttribute('href',open?'#i-x':'#i-search');
@@ -227,9 +250,9 @@
       e.preventDefault();mobileSearch(true);search.select();
     }
   });
-  function detail(card){
+  function detail(card,rate=false){
     const {id,title:full,info,author,origin,action}=card.dataset;
-    if(location.hash.startsWith('#game-') && location.hash!=='#game-'+id){
+    if(/^#(game|review)-/.test(location.hash) && !rate && location.hash!=='#game-'+id){
       try{history.replaceState(null,'','#game-'+id)}catch{}
     }
     dialog.dataset.id=id;
@@ -246,6 +269,7 @@
     one('.links',dialog).replaceChildren(...all('.links a',card).map(a=>a.cloneNode(true)));
     one('.lucky',dialog).hidden=shown.length<2;
     syncSave(one('#detail-save'),id);
+    reviews.display(card,rate);
     if(!dialog.open)dialog.showModal();
     dialog.scrollTop=0;
   }
@@ -259,7 +283,7 @@
   one('.primary',dialog).onclick=()=>remember(dialog.dataset.id);
   one('#detail-save').onclick=()=>toggle(dialog.dataset.id);
   dialog.addEventListener('close',()=>{
-    if(location.hash.startsWith('#game-') && !dialog.open)filterChange();
+    if(/^#(game|review)-/.test(location.hash) && !dialog.open)filterChange();
   });
   one('.close',dialog).onclick=()=>dialog.close();
   dialog.addEventListener('click',e=>{
@@ -278,5 +302,5 @@
     if(dialog.open)syncSave(one('#detail-save'),dialog.dataset.id);
     render();
   });
-  showFeature(0);route();
+  showFeature(0);route();reviews.load();
 })();

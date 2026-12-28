@@ -8,7 +8,9 @@
   <title>AI ARCADE · AI 游戏库 — 杨老师玩AI</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 11'%3E%3Cpath fill='%23a285ff' fill-rule='evenodd' d='M2 0h2v2H2zM9 0h2v2H9zM2 3h2V2h5v1h2v2h2v4h-2V7h-1v2H3V7H2v2H0V5h2zm2 2v2h1V5zm4 0v2h1V5zM2 9h2v2H2zm7 0h2v2H9z'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/arcade.css">
-  <script defer src="assets/arcade.js?v=82"></script>
+  <link rel="stylesheet" href="assets/reviews.css">
+  <script defer src="assets/reviews.js"></script>
+  <script defer src="assets/arcade.js?v=reviews1"></script>
   <noscript><style>.js,.jsbar{display:none!important}.extra{display:block!important;color:#b3b2c0;font-size:14px}.links a{text-decoration:underline}.cardline{cursor:default}</style></noscript>
 </head>
 <body>
@@ -74,12 +76,21 @@
     <div class="pips js" aria-label="选择精选游戏"></div>
     <div class="arrows js"><button aria-label="上一款" id="prev"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-prev"/></svg></button><button aria-label="下一款" id="next"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-next"/></svg></button></div>
   </section>
+  <div class="discovery js">
+    <div class="pick-row" aria-label="按场景挑游戏">
+      <strong>今天怎么玩</strong>
+      <a href="#solo"><img src="assets/arcade/14.webp" alt="">自己放松</a>
+      <a href="#friends"><img src="assets/arcade/73.webp" alt="">朋友同玩</a>
+      <a href="#lab"><img src="assets/arcade/81.webp" alt="">动手实验</a>
+    </div>
+    <div class="score-strip"><a href="#ratings"><span aria-hidden="true">★</span> 玩家评分 <span aria-hidden="true">›</span></a><button id="activity" aria-live="polite" disabled>读取评分中…</button></div>
+  </div>
   <section class="library" aria-labelledby="listtitle">
     <div class="bar"><div class="bar-title"><h2 id="listtitle">全部游戏</h2><span id="count" role="status">83</span></div>
       <div class="options js">
         <button class="lucky" aria-label="随机玩一个"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-shuffle"/></svg><span>随机玩一个</span></button>
         <div class="sort"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-filter"/></svg><span id="sorttext">推荐排序</span><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-down"/></svg>
-          <select aria-label="游戏排序" id="sort"><option value="default">推荐排序</option><option value="latest">最近收录</option><option value="name">名称排序</option></select>
+          <select aria-label="游戏排序" id="sort"><option value="default">推荐排序</option><option value="rating">玩家评分</option><option value="popular">评分最多</option><option value="latest">最近收录</option><option value="name">名称排序</option></select>
         </div>
       </div>
     </div>
@@ -99,6 +110,7 @@
         <div id="scope-menu" hidden><button data-scope="any">全部来源</button><button data-scope="local">仓库内游戏</button><button data-scope="external">其他外部游戏</button></div>
       </div>
     </div>
+    <div id="selection" class="js" hidden><span></span><a href="#home">全部游戏</a></div>
     <div class="shelf">
       <article data-id="81" data-genre="sim puzzle" data-origin="external" data-title="万物工坊 · Matter Workshop" data-author="Shengteng Hou" data-info="86 种物质 · 中文" data-action="开始游戏">
         <div class="art"><a href="https://shengtenghou4-star.github.io/matter-workshop/" class="launch" aria-label="开始游戏 · 万物工坊 · Matter Workshop" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" width="470" height="260" alt="" src="assets/arcade/81.webp"><span class="playcue"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-play"/></svg></span></a><button class="save js" aria-label="收藏 万物工坊" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-heart"/></svg></button></div>
@@ -527,12 +539,44 @@
   <div class="dialog-art"><img alt=""><button class="close" aria-label="关闭详情"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-x"/></svg></button></div>
   <div class="dialog-body">
    <div id="detail-info"></div><h2 id="detail-title"></h2>
+   <div class="detail-tabs js">
+     <button id="about-tab" aria-pressed="true">游戏介绍</button>
+     <button id="review-tab" aria-pressed="false">玩家点评</button>
+   </div>
+   <div id="about-pane">
    <div id="credit"></div><p id="description"></p><p id="session-note" hidden>当前浏览器未启用存储，收藏仅在本页有效。</p><div id="verify" hidden>已核对试玩入口，实际驾驶操作待复核。</div>
    <div class="detail-actions"><a class="primary" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-play"/></svg><span>开始游戏</span></a>
      <button class="glass" id="detail-save" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-heart"/></svg><span>收藏</span></button>
      <button class="lucky" title="再换一个" aria-label="再换一个"><svg aria-hidden="true" viewBox="0 0 24 24" class="ic"><use href="#i-shuffle"/></svg></button>
    </div>
    <div class="links"></div>
+   </div>
+   <section id="review-pane" aria-label="玩家点评" hidden>
+     <div class="review-top"><strong id="score-total"></strong><button id="play-again">查看玩法</button></div>
+     <div id="device-results" hidden></div>
+     <div id="verification" hidden></div>
+     <div id="review-message" role="status"></div>
+     <button id="retry" hidden>重新加载点评</button>
+     <form id="review-form" hidden>
+       <fieldset><legend>你觉得好玩吗？</legend>
+        <div class="stars"></div><span id="score-hint"></span>
+       </fieldset>
+       <div class="devices" role="group" aria-label="游玩设备"><span>在哪玩</span>
+         <label><input type="radio" name="device" value="" checked>不填</label>
+         <label><input type="radio" name="device" value="手机">手机</label>
+         <label><input type="radio" name="device" value="电脑">电脑</label>
+         <label><input type="radio" name="device" value="平板">平板</label>
+       </div>
+       <textarea name="note" maxlength="180" rows="3" aria-label="短评，选填" placeholder="可选写一句，哪一步最过瘾，或哪里让你想退出？"></textarea>
+       <div class="privacy"><span>匿名公开，请勿填写个人信息。</span><output id="chars">0 / 180</output></div>
+       <div class="review-actions">
+         <button id="withdraw" type="button" hidden>撤回</button>
+         <button type="submit" class="primary">发布评分</button>
+       </div>
+       <p class="policy">发布时需通过防刷验证。同一网络每款游戏 24 小时内限新增两份评分。同一浏览器可修改或撤回，清除本站数据后将失去编辑权限。</p>
+     </form>
+     <div id="notes"></div>
+   </section>
   </div>
 </dialog>
 <div class="toast" role="status" hidden></div>
