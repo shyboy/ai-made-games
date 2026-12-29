@@ -1,6 +1,6 @@
 const SITE = 'https://shyboy.github.io';
 const DEV = 'http://127.0.0.1:4183';
-const LAST_GAME = 82;
+const LAST_GAME = 84;
 
 function reply(data, status = 200) {
   return Response.json(data, {status, headers: {'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff'}});
