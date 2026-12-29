@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 260">
+ <defs><radialGradient id="g" cx="76%" cy="46%" r="73%"><stop stop-color="#ffb956" stop-opacity=".52"/><stop offset="1" stop-color="#471926"/></radialGradient></defs>
+ <path fill="#471926" d="M0 0h470v260H0z"/><path fill="url(#g)" d="M0 0h470v260H0z"/>
+ <g stroke="#ffb956" fill="none"><circle cx="356" cy="124" r="88"/><circle cx="356" cy="124" r="98" stroke-dasharray="1 6" stroke-width="4"/></g>
+ <g stroke="#ffb956" stroke-width="4" fill="#471926" stroke-linejoin="round"><path d="M300 182h112m-99-8v-25h86v25m-98-26q35-4 55-24 20 20 55 24zm20-30q25-6 35-22 10 16 35 22zm14-6V88h42v24m-50-25q20-7 29-25 9 18 29 25z"/></g>
+ <g font-family="monospace" fill="#ffb956" font-weight="bold"><text x="30" y="57" font-size="15" letter-spacing="3">JAVA / RPG</text>
+ <text x="30" y="128" font-family="sans-serif" font-size="37" fill="#fff">初唐风云录</text>
+ <text x="31" y="164" font-family="sans-serif" font-size="23">回合制冒险</text>
+ <text x="30" y="223" font-size="14" letter-spacing="2">WEB PORT  /  083</text></g>
+</svg>

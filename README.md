@@ -2,7 +2,7 @@
 
 **[打开游戏库](https://shyboy.github.io/ai-made-games/)　·　[玩家评分](https://shyboy.github.io/ai-made-games/#ratings)　·　[最近玩过，回来点评](https://shyboy.github.io/ai-made-games/#recent)　·　[投稿](https://github.com/shyboy/ai-made-games/issues/new)**
 
-83 款 AI 参与制作的游戏。想先玩一局，点游戏名进入详情。想知道值不值得花时间，先看看玩过的人怎么说。
+85 款 AI 参与制作的游戏。想先玩一局，点游戏名进入详情。想知道值不值得花时间，先看看玩过的人怎么说。
 
 | [![锦鲤消消](assets/arcade/14.webp)](https://shyboy.github.io/ai-made-games/#game-14) | [![轮渡存根](assets/arcade/73.webp)](https://shyboy.github.io/ai-made-games/#game-73) | [![万物工坊](assets/arcade/81.webp)](https://shyboy.github.io/ai-made-games/#game-81) |
 | --- | --- | --- |
@@ -29,7 +29,7 @@
 
 [仓库内的游戏](#仓库内的游戏) · [外部游戏](#外部游戏) · [游玩前说明](#游玩前说明) · [提交新游戏](#提交新游戏)
 
-13 款游戏可从仓库下载，另外 70 个条目链接到原作者网站。点封面试玩，点标题看介绍和出处。收藏和最近玩过的记录只保存在当前浏览器。封面及精选横幅为 AI 创作的示意图。
+13 款游戏可从仓库下载，另外 72 个条目链接到原作者网站。点封面试玩，点标题看介绍和出处。收藏和最近玩过的记录只保存在当前浏览器。封面及精选横幅为 AI 创作的示意图。
 
 ## 仓库内的游戏
 
@@ -145,6 +145,8 @@
 
 | 游戏 | 作者／发布者 | 试玩／获取 | 出处 | 玩家点评 |
 | --- | --- | --- | --- | --- |
+| 初唐风云录（回合制 RPG，非官方 AI 辅助移植，推荐电脑） | 移植 [xianliflc](https://github.com/xianliflc) | [外站试玩](https://xianliflc.github.io/java_port_games/chutang/play/index.zh-Hans.html) | [移植说明](https://github.com/shyboy/ai-made-games/issues/17) | [看点评](https://shyboy.github.io/ai-made-games/#review-83) |
+| 魔界战纪-魔女奇缘（动作 RPG，非官方 AI 辅助移植，推荐电脑） | 移植 [xianliflc](https://github.com/xianliflc) | [外站试玩](https://xianliflc.github.io/java_port_games/mojie/play/index.zh-Hans.html) | [移植说明](https://github.com/shyboy/ai-made-games/issues/17) | [看点评](https://shyboy.github.io/ai-made-games/#review-84) |
 | 天命人·黑风山（《黑神话：悟空》同人） | [oneoyn](https://www.v2ex.com/member/oneoyn) | [开始游戏](https://wukong.cnmwx.com/) | [作者发布帖](https://www.v2ex.com/t/1244710) | [看点评](https://shyboy.github.io/ai-made-games/#review-24) |
 | 起源 Origin | [DFarm6](https://github.com/DFarm6) | [开始游戏](https://dfarm6.github.io/origin-16bit-arpg/) | [原仓库](https://github.com/DFarm6/origin-16bit-arpg) | [看点评](https://shyboy.github.io/ai-made-games/#review-30) |
 | 天际5（需本地运行） | [zexadev](https://github.com/zexadev) | [下载及运行说明](https://github.com/zexadev/tianjie5#快速开始) | [原仓库](https://github.com/zexadev/tianjie5) | [看点评](https://shyboy.github.io/ai-made-games/#review-32) |
@@ -191,6 +193,8 @@
 
 <details>
 <summary>收录与核验记录</summary>
+
+**2026-12-29 更新**　新增《初唐风云录》和《魔界战纪-魔女奇缘》两个外链。移植者 xianliflc 说明大部分移植代码由 Claude 和 Grok 编写。两款均为非官方移植，原版素材归原权利人，授权情况未核实。桌面 Chrome 已核验开场，未做手机真机测试。
 
 **2026-12-28 更新**　新增 10 款外链投稿，包含[《桌上山居》](https://shyboy.github.io/ai-made-games/#game-82)（18+ 电脑试玩）、[《万物工坊》](https://shyboy.github.io/ai-made-games/#game-81)《轮渡存根》《错红线》《精灵奇想物语》、Kamea、Dots Town，以及 EV LOONG 的电龙赛车、东川越野赛和沙漠电音赛车。已在电脑浏览器核对入口。《桌上山居》仅核对到年龄确认页。未逐款通关或用手机实测。
 
