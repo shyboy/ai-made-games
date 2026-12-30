@@ -1,15 +1,24 @@
 # AI ARCADE · AI 游戏库
 
-**[打开游戏库](https://shyboy.github.io/ai-made-games/)　·　[玩家评分](https://shyboy.github.io/ai-made-games/#ratings)　·　[最近玩过，回来点评](https://shyboy.github.io/ai-made-games/#recent)　·　[投稿](https://github.com/shyboy/ai-made-games/issues/new)**
+**[打开游戏库](https://shyboy.github.io/ai-made-games/)　·　[玩家评分](https://shyboy.github.io/ai-made-games/#ratings)　·　[最近玩过](https://shyboy.github.io/ai-made-games/#recent)　·　[我要投稿](#提交新游戏)**
 
-85 款 AI 参与制作的游戏。想先玩一局，点游戏名进入详情。想知道值不值得花时间，先看看玩过的人怎么说。
+90 款 AI 参与制作的游戏，其中 [13 款可直接下载](#仓库内的游戏)，[77 款由作者或发布方提供外部入口](#外部游戏)。在游戏库里点封面试玩，点标题看玩法、设备要求和出处。
 
-| [![锦鲤消消](assets/arcade/14.webp)](https://shyboy.github.io/ai-made-games/#game-14) | [![轮渡存根](assets/arcade/73.webp)](https://shyboy.github.io/ai-made-games/#game-73) | [![万物工坊](assets/arcade/81.webp)](https://shyboy.github.io/ai-made-games/#game-81) |
-| --- | --- | --- |
-| **自己放松一下** · [锦鲤消消](https://shyboy.github.io/ai-made-games/#game-14) | **和朋友一起猜** · [轮渡存根](https://shyboy.github.io/ai-made-games/#game-73) | **动手做个实验** · [万物工坊](https://shyboy.github.io/ai-made-games/#game-81) |
-| 移动池里的瓷片，凑齐三个相同图案。可下载离线玩。 | 一人看半张船票，交换线索找座位。谜题免费，正篇另购。 | 在树梢上画一片湖，再挖开山坡引水。推荐电脑键鼠，记得存档。 |
+## 12 月 30 日新收录
+
+点封面或游戏名，先看玩法和点评。五款均在原站游玩。
+
+| 游戏 | 第一局试试 | 开始前 |
+| :--- | :--- | :--- |
+| [<img src="assets/arcade/85.svg" width="144" alt="六楼不包邮">](https://shyboy.github.io/ai-made-games/#game-85)<br>**[六楼不包邮](https://shyboy.github.io/ai-made-games/#game-85)** | 在「挑战」输入 **4502**。把造价从 60 降到 45，还能把两箱碗和冰箱送上六楼吗？ | 电脑鼠标。免费试送 5 单，也可自由搭建，完整版另购。 |
+| [<img src="assets/arcade/86.svg" width="144" alt="云岬飞行">](https://shyboy.github.io/ai-made-games/#game-86)<br>**[云岬飞行](https://shyboy.github.io/ai-made-games/#game-86)** | 从空中起飞，点一下场景，按 **G** 看自动驾驶。再按一次，自己对准跑道。 | 推荐电脑键盘。需支持 WebGL 和 DecompressionStream 的新版浏览器。 |
+| [<img src="assets/arcade/87.svg" width="144" alt="A Kitten's Way Home">](https://shyboy.github.io/ai-made-games/#game-87)<br>**[A Kitten's Way Home](https://shyboy.github.io/ai-made-games/#game-87)** | 跟着小猫走上雨夜的曼哈顿桥。车灯靠近时，找空隙侧移或低头躲避。 | 网页免费。匿名统计默认开启，可在标题页或暂停菜单关闭。 |
+| [<img src="assets/arcade/88.svg" width="144" alt="泡泡鱼塘">](https://shyboy.github.io/ai-made-games/#game-88)<br>**[泡泡鱼塘](https://shyboy.github.io/ai-made-games/#game-88)** | 先摆尾捉三只虾，带灯鱼回家。想给鱼画尾巴？从设置进入旧版手绘鱼塘。 | 免注册。设置里可关闭默认开启的操作与回访统计。 |
+| [<img src="assets/arcade/89.svg" width="144" alt="水滴·五国舰阵">](https://shyboy.github.io/ai-made-games/#game-89)<br>**[水滴·五国舰阵](https://shyboy.github.io/ai-made-games/#game-89)** | 按 **7** 切换星矛，按住 **Shift** 穿阵。回放时试试追兵的视角。 | 电脑键鼠，需 WebGPU 或 WebGL 2。网页完整免费，离线包另售。含快速运动与闪光。 |
 
 ## 今天怎么玩
+
+[自己放松](https://shyboy.github.io/ai-made-games/#solo) · [朋友同玩](https://shyboy.github.io/ai-made-games/#friends) · [动手实验](https://shyboy.github.io/ai-made-games/#lab)
 
 | 场景 | 从这里开始 | 玩之前先看 |
 | --- | --- | --- |
@@ -21,15 +30,13 @@
 
 ## 玩家点评
 
-[查看玩家评分](https://shyboy.github.io/ai-made-games/#ratings) · [打开最近玩过的游戏](https://shyboy.github.io/ai-made-games/#recent)
+每款游戏可打 **1–5 星**，也可以写一句短评。试试写下设备、最喜欢的关卡，或让你中途退出的原因。[回到最近玩过的游戏](https://shyboy.github.io/ai-made-games/#recent)
 
-玩过后，选 1–5 星，也可以留一句短评。写下你用的设备、哪一步最好玩，或是什么让你关掉了游戏。别人选游戏时，这些细节比一句“好玩”更有用。
-
-无需登录，发布时由 Cloudflare Turnstile 验证。评分和短评匿名公开。同一网络每款游戏 24 小时内最多新增两份评分。选填设备后，其他玩家可以看到手机、电脑和平板各自的均分和评分数。每个浏览器对每款游戏保留一份，可改分或撤回，清除本站数据后会失去编辑权限。评分数按提交记录统计。排序时，满 3 份评分的游戏优先，组内先看均分，再看评分数。没有评分的游戏排在末尾。
+- **发布和撤回**　无需登录，点评匿名公开，请勿填写个人信息。同一浏览器每款游戏保留一份评分，可修改或撤回。清除本站数据后会失去编辑权限。
+- **评分规则**　发布时需通过 Cloudflare Turnstile 验证。同一网络每款游戏 24 小时内最多新增两份评分。满 3 份的游戏优先展示，组内先看均分，再看评分数。选填设备后可分设备查看均分。[查看完整规则](docs/玩家点评.md)
+- **数据与隐私**　收藏和最近玩过的记录只存在当前浏览器。外部游戏各有自己的存档和统计设置，详见原站说明。封面和横幅为 AI 创作的示意图。
 
 [仓库内的游戏](#仓库内的游戏) · [外部游戏](#外部游戏) · [游玩前说明](#游玩前说明) · [提交新游戏](#提交新游戏)
-
-13 款游戏可从仓库下载，另外 72 个条目链接到原作者网站。点封面试玩，点标题看介绍和出处。收藏和最近玩过的记录只保存在当前浏览器。封面及精选横幅为 AI 创作的示意图。
 
 ## 仓库内的游戏
 
@@ -76,7 +83,9 @@
 
 ## 外部游戏
 
-这些作品保留在原作者处，本仓库只收录入口和出处。AI 参与制作的信息依据创作者的公开说明；少数作品需要下载后在本地运行。
+外部作品只收录入口、介绍和出处。AI 参与情况依据创作者的公开说明。部分作品有付费内容或需要本地运行，具体以原站为准。
+
+[广告小游戏](#广告里的游戏) · [策略与经营](#策略塔防与经营) · [动作与竞速](#动作射击与竞速) · [角色与冒险](#角色扮演与文字冒险) · [益智与休闲](#益智与休闲-1) · [多人游戏](#联机与游戏合集)
 
 ### 广告里的游戏
 
@@ -117,6 +126,9 @@
 
 | 游戏 | 作者／发布者 | 试玩／获取 | 出处 | 玩家点评 |
 | --- | --- | --- | --- | --- |
+| 云岬飞行（电脑键盘飞越海湾，穿环降落，需新版浏览器和 WebGL） | [Shengteng Hou](https://github.com/shengtenghou4-star) | [进入飞行](https://huggingface.co/spaces/shengtenghou4/cape-flight) | [投稿 #21](https://github.com/shyboy/ai-made-games/issues/21) | [看点评](https://shyboy.github.io/ai-made-games/#review-86) |
+| A Kitten's Way Home（雨夜带小猫避开车流，网页免费，匿名统计默认开启，可在标题页关闭） | Li Zhen / SoloPup (OakcoderX) | [免费试玩](https://a-kittens-way-home.crdc95k4nj.chatgpt.site/) | [投稿 #22](https://github.com/shyboy/ai-made-games/issues/22) | [看点评](https://shyboy.github.io/ai-made-games/#review-87) |
+| 水滴·五国舰阵（驾驶水滴穿越舰阵，电脑键鼠，含快速运动与闪光，网页完整免费，离线包另售） | zzkws | [玩免费网页版](https://droplet-fleet.zzkws.chatgpt.site/) | [投稿 #24](https://github.com/shyboy/ai-made-games/issues/24) | [看点评](https://shyboy.github.io/ai-made-games/#review-89) |
 | 鹈鹕骑自行车 | [riba2534](https://github.com/riba2534) | [开始游戏](https://claude-opus-5-5.riba2534.cn/) | [Claude Opus 5.5 Demo](https://github.com/riba2534/claude-opus-5-5-demo) | [看点评](https://shyboy.github.io/ai-made-games/#review-21) |
 | 穿越火线·运输船 | [riba2534](https://github.com/riba2534) | [开始游戏](https://claude-opus-5-5-cf-transport-ship.pages.dev/) | [Claude Opus 5.5 Demo](https://github.com/riba2534/claude-opus-5-5-demo) | [看点评](https://shyboy.github.io/ai-made-games/#review-22) |
 | QQ 飞车 | [riba2534](https://github.com/riba2534) | [开始游戏](https://claude-opus-5-5-qqfeiche3d.pages.dev/) | [Claude Opus 5.5 Demo](https://github.com/riba2534/claude-opus-5-5-demo) | [看点评](https://shyboy.github.io/ai-made-games/#review-23) |
@@ -159,6 +171,8 @@
 
 | 游戏 | 作者／发布者 | 试玩／获取 | 出处 | 玩家点评 |
 | --- | --- | --- | --- | --- |
+| 六楼不包邮（搭弹射机送货上楼，电脑鼠标操作，免费 5 单和自由搭建，完整版另购） | guo6x | [免费试送 5 单](https://guo6x.itch.io/sixth-floor-express) | [投稿 #20](https://github.com/shyboy/ai-made-games/issues/20) | [看点评](https://shyboy.github.io/ai-made-games/#review-85) |
+| 泡泡鱼塘（捉虾护送灯鱼，设置里可进旧版手绘鱼塘，也可关闭默认开启的匿名统计） | Bubble Pond Studio | [进入鱼塘](https://paperboat-pond-k7v3.tastymalt16.chatgpt.site/play?lang=zh&from=hub&v=027) | [投稿 #23](https://github.com/shyboy/ai-made-games/issues/23) | [看点评](https://shyboy.github.io/ai-made-games/#review-88) |
 | Color Tiles | [winterscott999](https://www.v2ex.com/member/winterscott999) | [开始游戏](https://colortilesgame.net/) | [作者发布帖](https://www.v2ex.com/t/1228585) | [看点评](https://shyboy.github.io/ai-made-games/#review-26) |
 | Clauding · 动词猎人（抓 Claude Code 转圈动词，零依赖，MIT；界面英文，帮助含中文） | [BIGBALLON](https://github.com/BIGBALLON) | [开始游戏](https://bigballon.github.io/clauding_hacker/) | [原仓库](https://github.com/BIGBALLON/clauding_hacker) | [看点评](https://shyboy.github.io/ai-made-games/#review-43) |
 | Tree Appreciator · 赏树（Claude Opus 5.5 一次成型，3D 找茬：两棵同源树找三处不同，英文界面） | Simon Willison | [开始游戏](https://tools.simonwillison.net/tree-appreciator) | [作者文章](https://simonw.substack.com/p/the-october-inflection-point-for) | [看点评](https://shyboy.github.io/ai-made-games/#review-48) |
@@ -189,20 +203,20 @@
 - **语言与时长**：《100 Games》《LittleJS Arcade》《EPOCH》和 Spy Hunter 为英文界面；《Clauding》界面英文、帮助含中文，《Clawd Arcade》为中英双语，《hollowlullaby》为中文作品集。《归零协议》单局约二三十分钟。新增的 Battle Drones、Emberwick、Tree Appreciator、Quarter Sun Cove、Eyrie、Fly 均为英文界面；2026-11-16 新增的 4 款及 Ant Games 的 4 款作品（Warship Workshop、Bridge Stress Test、Scarecrow Smasher、Star Against the Dark）亦为英文界面；《PumpkinLab》为英 / 荷双语；《PokéBonk》含简体中文。
 - **版本与同人**：《晴湾防线无尽版》《棱镜交火》《象棋》与《晴湾防线》同属 iiduce 的游戏站，无尽版难度更高。《穿越火线》《QQ 飞车》《黑神话：悟空》《天际5》《Spy Hunter》《PokéBonk》相关条目为非官方同人或致敬作品，与原游戏厂商无关。
 
-2026-12-14 已核对 8 款新增游戏的页面和内嵌游戏入口，其中《Crowd Blaster》在电脑浏览器中试玩至第二关。其他 43 个外部条目本次未逐条复核。游戏内容及后续可用性以原作者网站为准。
-
 <details>
 <summary>收录与核验记录</summary>
 
+**2026-12-30 核验**　桌面 Chrome 已进入《六楼不包邮》的 4502 挑战、《云岬飞行》的空中自动驾驶、A Kitten's Way Home 的首关、《泡泡鱼塘》的深海寻灯和《水滴·五国舰阵》的驾驶界面。未逐款通关或做移动真机测试。小猫和鱼塘在本次访问时默认开启匿名统计，分别可在标题页和设置中关闭。
+
 **2026-12-29 更新**　新增《初唐风云录》和《魔界战纪-魔女奇缘》两个外链。移植者 xianliflc 说明大部分移植代码由 Claude 和 Grok 编写。两款均为非官方移植，原版素材归原权利人，授权情况未核实。桌面 Chrome 已核验开场，未做手机真机测试。
 
-**2026-12-28 更新**　新增 10 款外链投稿，包含[《桌上山居》](https://shyboy.github.io/ai-made-games/#game-82)（18+ 电脑试玩）、[《万物工坊》](https://shyboy.github.io/ai-made-games/#game-81)《轮渡存根》《错红线》《精灵奇想物语》、Kamea、Dots Town，以及 EV LOONG 的电龙赛车、东川越野赛和沙漠电音赛车。已在电脑浏览器核对入口。《桌上山居》仅核对到年龄确认页。未逐款通关或用手机实测。
+**2026-12-28 更新**　新增 10 款外链投稿，包含[《桌上山居》](https://shyboy.github.io/ai-made-games/#game-82)（18+ 电脑试玩）、[《万物工坊》](https://shyboy.github.io/ai-made-games/#game-81)、《轮渡存根》《错红线》《精灵奇想物语》、Kamea、Dots Town，以及 EV LOONG 的电龙赛车、东川越野赛和沙漠电音赛车。已在电脑浏览器核对入口。《桌上山居》仅核对到年龄确认页。未逐款通关或用手机实测。
 
 **2026-12-27 更新**：新增 5 款外链投稿：EV LOONG 的圣诞雪山挑战、秋名山漂移王、纽约公路赛，以及《巨钳湾 · Echo Squad》和《同桌默契大考验 One or Two?》。当日两款休闲游戏通过开局核验；三款赛车入口有响应，驾驶操作尚待复核。
 
 **2026-12-24 更新**：合并收录 Ant Games 使用 Claude Code 开发的 4 款免费 3D/动作网页游戏（Warship Workshop、Bridge Stress Test、Scarecrow Smasher、Star Against the Dark），当日核验均可访问。
 
-**2026-12-14 更新**　新增 [广告里的游戏](https://shyboy.github.io/ai-made-games/#ad-games) 专区，收录 8 款 Arcade Whale 作品。想一直玩倍数门，推荐从《Crowd Blaster》开始。电脑上试玩时，第一关结束点一次就进了第二关，没要求先升级。
+**2026-12-14 更新**　新增 [广告里的游戏](https://shyboy.github.io/ai-made-games/#ad-games) 专区，收录 8 款 Arcade Whale 作品，当天已核对页面和内嵌游戏入口。想一直玩倍数门，推荐从《Crowd Blaster》开始。电脑上试玩时，第一关结束点一次就进了第二关，没要求先升级。
 
 **2026-11-11 更新**：新增 12 款，新增条目均于当日核验可访问。本轮核心是 Claude Opus 5.5 的四款作品（Simon Willison，2026-10-28 称十月为氛围编程做游戏的拐点：一句“Make it a LOT more fun”真的能让游戏变好玩），以及 10 月中旬后走红的 PokéBonk（上线不久玩家破百万）、V2EX 10 月底至 11 月初的中文新作（LLM 塔防、大航海群像志、AI 代打 SLG、GLM-5.3 刹车小游戏）和两款联机新作。
 
@@ -216,8 +230,14 @@
 
 ## 提交新游戏
 
-欢迎把用 AI 制作的游戏发给我。扫码添加微信时请备注「AI 游戏投稿」，并附上游戏名称、可玩或下载地址、作者署名，以及是否允许本仓库托管游戏文件。我核对后会更新收录。
+欢迎[提交 GitHub Issue](https://github.com/shyboy/ai-made-games/issues/new)，也可以扫码添加微信，备注「AI 游戏投稿」。推荐在投稿里写清下面几项，方便核验和署名。
+
+- 游戏名、作者署名、原站试玩或下载地址，以及第一局怎么玩。
+- AI 工具参与了哪些环节，例如编程、美术、配乐、测试或移植。
+- 适合的设备、操作方式、免费范围和另购内容，是否需要注册。
+- 存档位置、访问统计或研究数据的用途，以及玩家如何退出。
+- 只收录外链，还是另行授权托管文件。涉及移植或第三方素材时，请注明来源和使用范围。
 
 <img src="assets/wechat-qr.jpg" alt="杨老师个人微信二维码" width="300">
 
-微信号：`dreamger`。也可以直接[提交 Issue](https://github.com/shyboy/ai-made-games/issues)。
+微信号 `dreamger`
