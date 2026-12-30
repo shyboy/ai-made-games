@@ -19,6 +19,9 @@ window.arcadeReviews = ({cards, dialog, title, render, open}) => {
     if(body)Object.assign(options,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
     const response=await fetch(api+path,options);
     const data=await response.json();
+    if(response.status===404 && body?.action==='list'){
+      throw Error('这款游戏的点评暂未开放，可以先试玩，稍后重试。');
+    }
     if(!response.ok)throw Error(data.error || '未能完成操作。');
     return data;
   }
